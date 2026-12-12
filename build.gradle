@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'vn.camau.tanthanh.quanlynhankhau'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'vn.camau.tanthanh.quanlynhankhau'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
